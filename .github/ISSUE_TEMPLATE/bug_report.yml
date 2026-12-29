@@ -1,0 +1,123 @@
+
+name: Bug Report
+description: Report a problem with Personal File Hub.
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Personal File Hub!
+
+        Please search existing issues before submitting a report.
+
+        **Privacy notice:** This report is public. Do not include personal files, sensitive file paths, passwords, credentials, or confidential information.
+
+  - type: input
+    id: version
+    attributes:
+      label: Application version
+      description: Find your version in Settings → About.
+      placeholder: "e.g. 0.2.0"
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Enter your Windows version and build, if known.
+      placeholder: "e.g. Windows 11"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature
+      options:
+        - Installation and Updates
+        - Home and Navigation
+        - My Files and Folder Browsing
+        - Indexing and File Monitoring
+        - Search, Filters and Sorting
+        - Collections and Smart Collections
+        - Tags, Favorites and Pinned Items
+        - Related Files
+        - File Previews
+        - Photos and Music
+        - Untracked Items
+        - Duplicate Files
+        - Local Network Sharing
+        - Backup and Restore
+        - Settings and Appearance
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the problem
+      description: Clearly explain the issue you encountered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Click...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this happen?
+      options:
+        - Every time
+        - Frequently
+        - Occasionally
+        - Only once
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Screenshots, errors and additional information
+      description: Attach relevant screenshots or error messages. Remove sensitive information before uploading.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched existing issues for a similar report.
+          required: true
+        - label: I have removed personal and confidential information from this report.
+          required: true
