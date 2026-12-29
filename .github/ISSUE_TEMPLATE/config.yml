@@ -1,7 +1,8 @@
-
 blank_issues_enabled: false
-
 contact_links:
+  - name: Documentation and User Manual
+    url: https://harshrajranjan01.github.io/Personal_File_Hub_Releases/
+    about: Learn how to use Personal File Hub and troubleshoot common problems.
   - name: Questions and Community Support
     url: https://github.com/harshrajranjan01/Personal_File_Hub_Releases/discussions
-    about: Ask questions, get help, and discuss Personal File Hub with the community.
+    about: Ask questions and get help from the community.
