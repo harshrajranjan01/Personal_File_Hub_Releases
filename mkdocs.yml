@@ -1,0 +1,115 @@
+site_name: Personal File Hub v0.2.0
+site_description: Official user manual and product guide for Personal File Hub v0.2.0.
+site_url: https://harshrajranjan01.github.io/Personal_File_Hub_Releases/
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+strict: true
+copyright: Personal File Hub v0.2.0 documentation
+theme:
+  name: material
+  language: en
+  logo: assets/branding/favicon.svg
+  favicon: assets/branding/favicon.svg
+  font: false
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+  features:
+    - navigation.path
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+plugins:
+  - search:
+      lang: en
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - fenced_code
+  - sane_lists
+  - toc:
+      permalink: true
+extra_css:
+  - assets/stylesheets/pfh.css
+extra_javascript:
+  - assets/javascripts/screenshot-viewer.js
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/harshrajranjan01/Personal_File_Hub_Releases
+      name: GitHub releases and support
+  version_label: "v0.2.0"
+
+nav:
+  - Home: index.md
+  - User manual: manual.md
+  - "Getting started":
+      - "Start here": start/index.md
+      - "Install and update": start/install.md
+      - "First library": start/first-library.md
+  - "Interface and Home":
+      - "Interface and navigation": basics/interface.md
+      - "Home dashboard": basics/home.md
+  - "Find and manage files":
+      - "My Files and media libraries": files/browse.md
+      - "Search and filters": files/search.md
+      - "Sort and select": files/sort-select.md
+      - "Previews and file details": files/preview.md
+      - "File operations": files/actions.md
+      - "Manage indexed folders": files/sources.md
+      - "Availability and identity": files/availability.md
+  - "Virtual organization":
+      - "Collections": organization/collections.md
+      - "Organize files": organization/assign.md
+      - "Smart Collections": organization/smart.md
+      - "Tags": organization/tags.md
+      - "Favorites and Recent Files": organization/personal.md
+      - "Related Files": organization/related.md
+      - "Needs Organization": organization/needs-organization.md
+  - "Library maintenance":
+      - "Untracked Items overview": maintenance/untracked.md
+      - "Excluded items and local actions": maintenance/excluded.md
+      - "Stop and Resume Tracking": maintenance/stop-resume.md
+      - "Exclusion rules": maintenance/rules.md
+      - "Exceptions and saved decisions": maintenance/exceptions.md
+      - "Import and export rules": maintenance/rule-transfer.md
+      - "Duplicates": maintenance/duplicates.md
+      - "Safe duplicate deletion": maintenance/duplicate-delete.md
+  - "Local network access":
+      - "Local Network Sharing": sharing/connect.md
+      - "Use a paired browser": sharing/browser.md
+  - "Settings and recovery":
+      - "Settings reference": settings/index.md
+      - "Appearance, cache and activity": settings/appearance-storage.md
+      - "Backup and Restore": settings/backup.md
+  - "Practical workflows":
+      - "Practical workflows": guides/workflows.md
+  - "Reference and help":
+      - "Privacy and data ownership": reference/privacy.md
+      - "Keyboard and accessibility": reference/shortcuts.md
+      - "Troubleshooting": reference/troubleshooting.md
+      - "FAQ and glossary": reference/faq.md
+      - "Support and bug reporting": reference/support.md
+  - Screenshot gallery: gallery/index.md
+  - Asset credits: credits.md

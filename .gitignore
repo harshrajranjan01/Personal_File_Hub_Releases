@@ -1,0 +1,4 @@
+# Local MkDocs artifacts
+/site/
+/.venv/
+__pycache__/

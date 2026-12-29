@@ -1,0 +1,132 @@
+/* Brand colors, with neutral reading surfaces. No remote fonts. */
+:root {
+  --md-text-font: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --md-code-font: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --pfh-indigo: #625bf6;
+  --pfh-navy: #24205d;
+}
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #24205d;
+  --md-primary-fg-color--light: #383372;
+  --md-primary-fg-color--dark: #1b174d;
+  --md-accent-fg-color: #4d46d0;
+  --md-typeset-a-color: #4840c6;
+  --pfh-panel: #f5f6fa;
+  --pfh-border: #dfe1eb;
+  --pfh-button: #4d46d0;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #24205d;
+  --md-primary-fg-color--light: #383372;
+  --md-primary-fg-color--dark: #1b174d;
+  --md-accent-fg-color: #aaa7ff;
+  --md-typeset-a-color: #b0adff;
+  --md-default-bg-color: #171923;
+  --md-default-fg-color: #edf0f6;
+  --md-default-fg-color--light: #c5c9d6;
+  --md-default-fg-color--lighter: #a1a8b8;
+  --pfh-panel: #20232f;
+  --pfh-border: #3e4352;
+  --pfh-button: #a7a2ff;
+}
+.md-grid { max-width: 72rem; }
+.md-header__button.md-logo img, .md-header__button.md-logo svg {
+  height: 1.55rem;
+  width: 1.55rem;
+}
+.md-typeset { font-size: .83rem; line-height: 1.65; }
+.md-typeset h1 { font-weight: 650; letter-spacing: -.025em; }
+.md-typeset h2, .md-typeset h3 { font-weight: 600; letter-spacing: -.012em; }
+.md-typeset table:not([class]) { font-size: .73rem; }
+.md-typeset a:focus-visible, button:focus-visible, input:focus-visible,
+.md-nav__link:focus-visible, .md-header__button:focus-visible {
+  outline: 3px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+.md-typeset .md-button { border-radius: .35rem; font-weight: 650; margin: .2rem .35rem .25rem 0; padding: .6rem 1rem; }
+.md-typeset .md-button--primary {
+  background: var(--pfh-button); border-color: var(--pfh-button); color: #fff;
+}
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary { color: #171923; }
+.md-typeset .md-button:hover { filter: brightness(.92); }
+.md-typeset img[src*="screenshots/v0.2.0/"] {
+  display: block; max-width: 100%; height: auto; border: 1px solid var(--pfh-border);
+  border-radius: .38rem; background: var(--pfh-panel);
+}
+.md-typeset p:has(> .pfh-enlarge) { margin-bottom: .25rem; }
+.md-typeset p:has(> em:only-child) { margin-top: .3rem; }
+.md-typeset p > em:only-child { color: var(--md-default-fg-color--light); font-size: .72rem; }
+.pfh-enlarge {
+  background: transparent; border: 0; max-width: 100%; padding: 0; cursor: zoom-in;
+  display: inline-block; border-radius: .38rem; text-align: left;
+}
+.pfh-enlarge img { margin: 0; }
+.pfh-enlarge:focus-visible { outline: 3px solid var(--md-accent-fg-color); outline-offset: 3px; }
+.pfh-image-dialog {
+  width: min(96vw, 1520px); max-height: 96dvh; max-width: 96vw; padding: .75rem;
+  background: var(--md-default-bg-color); color: var(--md-default-fg-color);
+  border: 1px solid var(--pfh-border); border-radius: .5rem;
+  overflow: auto; box-shadow: 0 12px 60px #0004;
+}
+.pfh-image-dialog::backdrop { background: rgba(10, 13, 24, .8); }
+.pfh-image-dialog header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .65rem; }
+.pfh-image-dialog h2 { margin: 0; font-size: .8rem; font-weight: 600; }
+.pfh-image-dialog button {
+  border: 1px solid var(--pfh-border); border-radius: .3rem; color: inherit;
+  background: var(--pfh-panel); padding: .45rem .7rem; font-size: .74rem; cursor: pointer;
+}
+.pfh-image-dialog img { display: block; max-width: 100%; max-height: 80dvh; object-fit: contain; margin: 0 auto; }
+.pfh-image-dialog figcaption { margin-top: .5rem; font-size: .72rem; color: var(--md-default-fg-color--light); text-align: center; }
+.pfh-home { padding: .25rem 0 1.5rem; }
+.pfh-hero {
+  display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
+  align-items: center; gap: clamp(1rem, 3vw, 2.5rem);
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid var(--pfh-border);
+}
+.pfh-hero-copy .pfh-logo { height: auto; width: min(100%, 15rem); border: 0; margin-bottom: .6rem; }
+.pfh-logo-dark { display: none; }
+[data-md-color-scheme="slate"] .pfh-logo-dark { display: inline-block; }
+[data-md-color-scheme="slate"] .pfh-logo-light { display: none; }
+.pfh-release { font-size: .73rem; font-weight: 600; color: var(--md-default-fg-color--light); }
+.pfh-release span { margin-left: .6rem; font-weight: 400; }
+.pfh-hero h1 { font-size: clamp(1.85rem,3.2vw,3.1rem); line-height: 1.12; margin: .45rem 0 .65rem; color: var(--md-default-fg-color); }
+.pfh-hero-copy p { margin-top: .4rem; margin-bottom: .6rem; }
+.pfh-hero-image { min-width: 0; }
+.pfh-hero-image p:first-child { margin: 0; }
+.pfh-home h2 { margin-top: 1.7rem; font-size: 1.15rem; }
+.pfh-features {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem;
+}
+.pfh-feature { min-width: 0; padding: .8rem; border: 1px solid var(--pfh-border); border-radius: .55rem; }
+.pfh-feature > p:first-child { margin: 0; }
+.pfh-feature h3 { font-size: .9rem; margin: .75rem 0 .3rem; }
+.pfh-feature p:last-child { margin-bottom: .1rem; }
+.pfh-guide { margin-top: 1.4rem; padding: .8rem 1.2rem; background: var(--pfh-panel); border: 1px solid var(--pfh-border); border-radius: .55rem; }
+.pfh-guide h2 { margin-top: .1rem; }
+.pfh-guide-links ul { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem 1.5rem; padding-left: 0; margin-bottom: .3rem; list-style: none; }
+.pfh-guide-links li { margin-left: 0; margin-bottom: .2rem; }
+@media (max-width: 850px) {
+  .pfh-hero { grid-template-columns: 1fr; gap: .8rem; }
+  .pfh-hero-copy .pfh-logo { width: min(100%, 12rem); }
+  .pfh-features { grid-template-columns: 1fr; }
+  .pfh-guide-links ul { grid-template-columns: 1fr; gap: .35rem; }
+}
+@media (max-width: 420px) {
+  .pfh-home .md-button { display: block; text-align: center; margin-right: 0; }
+  .pfh-image-dialog { padding: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
+/* Comfortable landing-page margins for wide desktops. */
+.pfh-home { max-width: 64rem; margin-inline: auto; padding-inline: .75rem; }
+@media (max-width: 850px) { .pfh-home { padding-inline: 0; } }
+.md-typeset .pfh-guide-links ul { margin-left: 0; padding-left: 0; }
+.md-typeset .pfh-guide-links li { margin-left: 0; }
+@media (max-width: 420px) {
+  .md-header__title { font-size: .73rem; margin-left: .1rem; }
+  .pfh-hero { padding-top: 0; }
+  .pfh-hero-copy > p:first-child { margin-top: 0; }
+}
+.pfh-image-dialog .pfh-original { color: var(--md-typeset-a-color); font-size: .72rem; display: inline-block; margin: .4rem .2rem 0; }
