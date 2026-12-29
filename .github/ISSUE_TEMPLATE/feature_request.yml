@@ -1,0 +1,102 @@
+
+name: Feature Request
+description: Suggest a new feature or improvement for Personal File Hub.
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping shape the future of Personal File Hub!
+
+        Please search existing issues and discussions before submitting a request.
+
+        **Privacy notice:** This request is public. Do not include personal files, sensitive file paths, credentials, or confidential information.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature category
+      options:
+        - File Management
+        - Collections and Smart Collections
+        - Tags, Favorites and Organization
+        - Search, Filters and Sorting
+        - File Previews and Media
+        - Indexing and File Monitoring
+        - Untracked Items
+        - Duplicate Files
+        - Local Network Sharing
+        - Backup and Restore
+        - User Interface and Accessibility
+        - Performance
+        - Settings and Customization
+        - Platform Support
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What problem are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed feature or improvement
+      description: Describe what you would like Personal File Hub to do.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Practical use case
+      description: Explain how this feature would help you in everyday use.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or current workarounds
+      description: Are there existing methods or alternative solutions?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is this feature to you?
+      options:
+        - Essential for my workflow
+        - Significant improvement
+        - Useful but not essential
+        - Nice to have
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Include relevant examples, screenshots or design suggestions without exposing sensitive information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched existing issues and discussions for similar requests.
+          required: true
+        - label: I have removed personal and confidential information.
+          required: true
+        - label: I understand that submitting a request does not guarantee implementation.
+          required: true
