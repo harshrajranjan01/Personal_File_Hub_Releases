@@ -24,13 +24,16 @@ Bring your selected folders together into one local-first library. Organize file
 [Read the user manual](manual.md) &nbsp; [Release notes](https://github.com/harshrajranjan01/Personal_File_Hub_Releases/releases/tag/v0.2.0)
 
 </div>
-<div class="pfh-hero-image" markdown="1">
-
-![Nested collections in the released Windows application](assets/screenshots/v0.2.0/nested-collections.png)
-
-*Virtual collections bring resources together across your chosen folders.*
-
-</div>
+<figure class="pfh-hero-video" id="hero-video" aria-labelledby="hero-video-caption">
+  <div class="pfh-hero-video-frame">
+    <video class="pfh-launch-player" controls playsinline preload="none" width="1920" height="1080" poster="assets/video/Personal-File-Hub-Thumbnail.png" aria-label="Personal File Hub official launch video" tabindex="0">
+      <source src="assets/video/Personal-File-Hub-Official-Launch.mp4" type="video/mp4">
+      Your browser does not support embedded video. <a href="assets/video/Personal-File-Hub-Official-Launch.mp4">Open the official launch video (MP4)</a>.
+    </video>
+    <button type="button" class="pfh-hero-play" aria-label="Play the official launch video" hidden><span aria-hidden="true"></span></button>
+  </div>
+  <figcaption id="hero-video-caption">Watch the official launch video &middot; 1:18</figcaption>
+</figure>
 </div>
 
 ## Make your library work the way you think

@@ -13,6 +13,12 @@ Personal File Hub is a local-first Windows application for browsing, finding and
 
 **[Download v0.2.0 for Windows (x64)](https://github.com/harshrajranjan01/Personal_File_Hub_Releases/releases/download/v0.2.0/Personal_File_Hub_0.2.0_x64-setup.exe)** · [Release notes](https://github.com/harshrajranjan01/Personal_File_Hub_Releases/releases/tag/v0.2.0) · [User manual](docs/manual.md) · [Screenshot gallery](docs/gallery/index.md)
 
+## Watch the official launch video
+
+[![Watch the 78-second Personal File Hub official launch video on the website](docs/assets/video/Personal-File-Hub-Thumbnail.png)](https://harshrajranjan01.github.io/Personal_File_Hub_Releases/#hero-video)
+
+[Watch the video with embedded captions](https://harshrajranjan01.github.io/Personal_File_Hub_Releases/#hero-video) &middot; [Video credits](docs/credits.md#official-launch-video-and-thumbnail)
+
 ## Your files, your way
 
 ![Nested virtual collections in Personal File Hub](docs/assets/screenshots/v0.2.0/nested-collections.png)

@@ -53,6 +53,7 @@ extra_css:
   - assets/stylesheets/pfh.css
 extra_javascript:
   - assets/javascripts/screenshot-viewer.js
+  - assets/javascripts/hero-video.js
 extra:
   generator: false
   social:

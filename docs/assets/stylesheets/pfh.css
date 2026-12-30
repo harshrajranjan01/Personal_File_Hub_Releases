@@ -92,8 +92,6 @@
 .pfh-release span { margin-left: .6rem; font-weight: 400; }
 .pfh-hero h1 { font-size: clamp(1.85rem,3.2vw,3.1rem); line-height: 1.12; margin: .45rem 0 .65rem; color: var(--md-default-fg-color); }
 .pfh-hero-copy p { margin-top: .4rem; margin-bottom: .6rem; }
-.pfh-hero-image { min-width: 0; }
-.pfh-hero-image p:first-child { margin: 0; }
 .pfh-home h2 { margin-top: 1.7rem; font-size: 1.15rem; }
 .pfh-features {
   display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem;
@@ -130,3 +128,68 @@
   .pfh-hero-copy > p:first-child { margin-top: 0; }
 }
 .pfh-image-dialog .pfh-original { color: var(--md-typeset-a-color); font-size: .72rem; display: inline-block; margin: .4rem .2rem 0; }
+
+/* Hero video: preserve native controls and add a keyboard-accessible start button. */
+.md-typeset .pfh-hero-video {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  align-self: center;
+  scroll-margin-top: 4rem;
+}
+.pfh-hero-video-frame { position: relative; }
+.pfh-launch-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  box-sizing: border-box;
+  border: 1px solid var(--pfh-border);
+  border-radius: .55rem;
+  background: #171923;
+  object-fit: contain;
+}
+.pfh-hero-play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(3rem, 6vw, 4rem);
+  height: clamp(3rem, 6vw, 4rem);
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #4d46d0;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 4px 18px #14122e66;
+}
+.pfh-hero-play[hidden] { display: none; }
+.pfh-hero-play:hover { background: #3932b4; }
+.pfh-hero-play:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.pfh-hero-play span {
+  width: 0;
+  height: 0;
+  margin-left: .23rem;
+  border-top: .53rem solid transparent;
+  border-bottom: .53rem solid transparent;
+  border-left: .85rem solid currentColor;
+}
+.md-typeset .pfh-hero-video figcaption {
+  max-width: none;
+  margin: .55rem 0 0;
+  color: var(--md-default-fg-color--light);
+  font-size: .72rem;
+  font-style: normal;
+  text-align: center;
+}
+[data-md-color-scheme="slate"] .pfh-hero-copy .md-button:not(.md-button--primary) {
+  color: #c8c5ff;
+  border-color: #aaa7ff;
+}
+[data-md-color-scheme="slate"] .pfh-hero-copy .md-button:not(.md-button--primary):hover {
+  color: #fff;
+  border-color: #c8c5ff;
+  background-color: #383372;
+}
